@@ -8,6 +8,8 @@ class LoginPage:
         self.password_input = page.locator("#password")
         self.login_button = page.locator("#login-button")
 
+        self.error_message = page.locator("[data-test='error']")
+
 
     def open_login_page(self):
         self.page.goto("https://www.saucedemo.com/")
