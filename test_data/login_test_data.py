@@ -105,6 +105,17 @@ LOGIN_TEST_CASES = [
         "password": "",
         "expected": "error",
         "expected_error": "Username is required"
+    },
+
+    # long user name and password 
+    {
+            "test_id": "long_username_and_password",
+            "username": "fjdgndfgnisd;gjoipegnropfigwanruhgturiogo",
+            "password": "ldsk.mfjgdripag''''''hgkdth;'lk,[ygtpyrjkrymnjk[ut]]",
+            "expected": "error",
+            "expected_error": "Epic sadface: Username and password do not match any user in this service"
+
     }
 
 ]
+
