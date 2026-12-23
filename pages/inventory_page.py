@@ -86,10 +86,12 @@ class InventoryPage:
     def get_product_card(self, product_name):
 
         return self.product_items.filter(
-            has=self.product_names.filter(
-                has_text=product_name
+            has=self.page.get_by_text(
+                product_name,
+                exact=True
             )
         )
+
 
     # Add product to cart
     def add_product_to_cart(self, product_name):
