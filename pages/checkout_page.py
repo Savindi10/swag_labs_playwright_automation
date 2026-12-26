@@ -62,6 +62,15 @@ class CheckoutPage:
             '[data-test="back-to-products"]'
         )
 
+        # Menu and logout locators
+        self.menu_button = page.locator(
+               "#react-burger-menu-btn"
+        )
+
+        self.logout_link = page.locator(
+            '[data-test="logout-sidebar-link"]'
+        )
+
     # Enter customer information
     def enter_customer_information(
         self,
@@ -142,3 +151,11 @@ class CheckoutPage:
     def click_back_home(self):
 
         self.back_home_button.click()
+
+    # Open menu
+    def open_menu(self):
+        self.menu_button.click()
+
+    # Logout
+    def logout(self):
+       self.logout_link.click()

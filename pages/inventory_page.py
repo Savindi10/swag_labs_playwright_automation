@@ -25,6 +25,11 @@ class InventoryPage:
 
         self.cart_badge = page.locator('[data-test="shopping-cart-badge"]')
 
+        # Menu and logout locators
+        self.menu_button = self.page.locator("#react-burger-menu-btn")
+
+        self.logout_link = self.page.locator( '[data-test="logout-sidebar-link"]')
+
     # Get page title
     def get_page_title(self):
 
@@ -124,5 +129,14 @@ class InventoryPage:
         self.get_product_card(product_name).locator(
             ".inventory_item_name"
         ).click()
+
+    # Open menu
+    def open_menu(self):
+         self.menu_button.click()
+
+
+    # Logout
+    def logout(self):
+        self.logout_link.click()
 
 
