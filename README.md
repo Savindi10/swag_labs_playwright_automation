@@ -290,7 +290,7 @@ Test Execution Results
 **Execution Result:**
 
 ```
-51 passed, 1 warning in 309.30s
+51 passed
 ```
 
 Test Documentation
